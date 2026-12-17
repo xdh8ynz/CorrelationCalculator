@@ -1,0 +1,12 @@
+C:\Users\lsona\OneDrive\Desktop\AutumnProject\CorrelationAnalyzer\Core\bin\Debug\Core.dll
+C:\Users\lsona\OneDrive\Desktop\AutumnProject\CorrelationAnalyzer\Core\bin\Debug\Core.pdb
+C:\Users\lsona\OneDrive\Desktop\AutumnProject\CorrelationAnalyzer\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Users\lsona\OneDrive\Desktop\AutumnProject\CorrelationAnalyzer\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Users\lsona\OneDrive\Desktop\AutumnProject\CorrelationAnalyzer\Core\obj\Debug\Core.dll
+C:\Users\lsona\OneDrive\Desktop\AutumnProject\CorrelationAnalyzer\Core\obj\Debug\Core.pdb
+C:\Users\lsona\OneDrive\Desktop\CorrelationCalculator\Core\bin\Debug\Core.dll
+C:\Users\lsona\OneDrive\Desktop\CorrelationCalculator\Core\bin\Debug\Core.pdb
+C:\Users\lsona\OneDrive\Desktop\CorrelationCalculator\Core\obj\Debug\Core.csproj.AssemblyReference.cache
+C:\Users\lsona\OneDrive\Desktop\CorrelationCalculator\Core\obj\Debug\Core.csproj.CoreCompileInputs.cache
+C:\Users\lsona\OneDrive\Desktop\CorrelationCalculator\Core\obj\Debug\Core.dll
+C:\Users\lsona\OneDrive\Desktop\CorrelationCalculator\Core\obj\Debug\Core.pdb

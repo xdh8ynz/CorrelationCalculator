@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF95FB3-B535-411F-970B-0A8ADC715294}|Core\\Core.csproj|C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\core\\correlationcomputation\\correlationcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF95FB3-B535-411F-970B-0A8ADC715294}|Core\\Core.csproj|solutionrelative:core\\correlationcomputation\\correlationcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37C502-5BA2-402A-BD04-D7AACFA2209D}|GUI\\GUI.csproj|c:\\users\\lsona\\onedrive\\desktop\\correlationcalculator\\gui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD37C502-5BA2-402A-BD04-D7AACFA2209D}|GUI\\GUI.csproj|solutionrelative:gui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD37C502-5BA2-402A-BD04-D7AACFA2209D}|GUI\\GUI.csproj|C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\gui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DD37C502-5BA2-402A-BD04-D7AACFA2209D}|GUI\\GUI.csproj|solutionrelative:gui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF95FB3-B535-411F-970B-0A8ADC715294}|Core\\Core.csproj|C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\core\\data\\correlationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF95FB3-B535-411F-970B-0A8ADC715294}|Core\\Core.csproj|solutionrelative:core\\data\\correlationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF95FB3-B535-411F-970B-0A8ADC715294}|Core\\Core.csproj|C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\core\\data\\correlationdirection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF95FB3-B535-411F-970B-0A8ADC715294}|Core\\Core.csproj|solutionrelative:core\\data\\correlationdirection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF95FB3-B535-411F-970B-0A8ADC715294}|Core\\Core.csproj|C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\core\\correlationcomputation\\pearsoncorrelationcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF95FB3-B535-411F-970B-0A8ADC715294}|Core\\Core.csproj|solutionrelative:core\\correlationcomputation\\pearsoncorrelationcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF95FB3-B535-411F-970B-0A8ADC715294}|Core\\Core.csproj|C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\core\\tools\\correlationreportbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF95FB3-B535-411F-970B-0A8ADC715294}|Core\\Core.csproj|solutionrelative:core\\tools\\correlationreportbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EF95FB3-B535-411F-970B-0A8ADC715294}|Core\\Core.csproj|C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\core\\tools\\statisticutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF95FB3-B535-411F-970B-0A8ADC715294}|Core\\Core.csproj|solutionrelative:core\\tools\\statisticutil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CorrelationResult.cs",
+              "DocumentMoniker": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\Core\\Data\\CorrelationResult.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\CorrelationResult.cs",
+              "ToolTip": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\Core\\Data\\CorrelationResult.cs",
+              "RelativeToolTip": "Core\\Data\\CorrelationResult.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAwFMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T18:31:57.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CorrelationDirection.cs",
+              "DocumentMoniker": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\Core\\Data\\CorrelationDirection.cs",
+              "RelativeDocumentMoniker": "Core\\Data\\CorrelationDirection.cs",
+              "ToolTip": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\Core\\Data\\CorrelationDirection.cs",
+              "RelativeToolTip": "Core\\Data\\CorrelationDirection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T18:31:39.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PearsonCorrelationCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\Core\\CorrelationComputation\\PearsonCorrelationCalculator.cs",
+              "RelativeDocumentMoniker": "Core\\CorrelationComputation\\PearsonCorrelationCalculator.cs",
+              "ToolTip": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\Core\\CorrelationComputation\\PearsonCorrelationCalculator.cs",
+              "RelativeToolTip": "Core\\CorrelationComputation\\PearsonCorrelationCalculator.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T18:31:22.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CorrelationReportBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\Core\\Tools\\CorrelationReportBuilder.cs",
+              "RelativeDocumentMoniker": "Core\\Tools\\CorrelationReportBuilder.cs",
+              "ToolTip": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\Core\\Tools\\CorrelationReportBuilder.cs",
+              "RelativeToolTip": "Core\\Tools\\CorrelationReportBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T17:35:36.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CorrelationCalculator.cs",
+              "DocumentMoniker": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\Core\\CorrelationComputation\\CorrelationCalculator.cs",
+              "RelativeDocumentMoniker": "Core\\CorrelationComputation\\CorrelationCalculator.cs",
+              "ToolTip": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\Core\\CorrelationComputation\\CorrelationCalculator.cs",
+              "RelativeToolTip": "Core\\CorrelationComputation\\CorrelationCalculator.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T17:34:24.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\GUI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "GUI\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\GUI\\MainWindow.xaml",
+              "RelativeToolTip": "GUI\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-10T17:19:39.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\GUI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "GUI\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\GUI\\MainWindow.xaml.cs",
+              "RelativeToolTip": "GUI\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwDEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T17:17:17.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StatisticUtil.cs",
+              "DocumentMoniker": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\Core\\Tools\\StatisticUtil.cs",
+              "RelativeDocumentMoniker": "Core\\Tools\\StatisticUtil.cs",
+              "ToolTip": "C:\\Users\\lsona\\OneDrive\\Desktop\\CorrelationCalculator\\Core\\Tools\\StatisticUtil.cs",
+              "RelativeToolTip": "Core\\Tools\\StatisticUtil.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAcwGAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T17:16:03.164Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

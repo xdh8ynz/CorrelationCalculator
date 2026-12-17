@@ -1,0 +1,30 @@
+﻿<Window x:Class="GUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:GUI"
+        mc:Ignorable="d"
+        Title="CorrelationCalculator" Height="450" Width="800">
+    <Grid>
+        <TextBlock HorizontalAlignment="Center" Margin="0,20,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="20" MinWidth="188" FontSize="16"><Run Language="ru-ru" Text="Калькулятор корреляции"/></TextBlock>
+
+        <StackPanel HorizontalAlignment="Right" MinHeight="20" MinWidth="200" VerticalAlignment="Bottom" Orientation="Vertical" Margin="0,0,20,20" Width="233">
+            <Button x:Name="loadSamplesButton" Content="Загрузить выборки" Click="loadSamplesButton_Click"></Button>
+            <Button x:Name="defineCorrelationButton" Content="Определить коррелируемость" Click="defineCorrelationButton_Click"></Button>
+            <Button x:Name="saveCorrelationResult" Content="Сохранить отчёт" Click="saveCorrelationResult_Click"></Button>
+        </StackPanel>
+
+        <StackPanel HorizontalAlignment="Right" Height="254" Width="233" VerticalAlignment="Top" Orientation="Vertical" Margin="0,60,20,0">
+            <TextBlock x:Name="correlationResultBlock" TextWrapping="Wrap" VerticalAlignment="Center" HorizontalAlignment="Center" Text=""></TextBlock>
+        </StackPanel>
+
+        <DataGrid x:Name="gridSamples" HorizontalAlignment="Left" Margin="20,60,0,40" Width="474" BorderThickness="0" AutoGenerateColumns="False" IsReadOnly="True" HeadersVisibility="Column" Background="Transparent" RowBackground="Transparent">
+            <DataGrid.Columns>
+                <DataGridTextColumn Binding="{Binding ObservationNumber}" Width="*" Header="Номер наблюдения" />
+                <DataGridTextColumn Binding="{Binding X}" Width="*" Header="X" />
+                <DataGridTextColumn Binding="{Binding Y}" Width="*" Header="Y" />
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>
